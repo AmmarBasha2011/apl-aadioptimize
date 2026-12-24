@@ -1,0 +1,20 @@
+{
+  "name": "aadioptimize",
+  "package": "aadioptimize",
+  "version": "1.0.0",
+  "title": "مكتبة aadioptimize للغة APL",
+  "description": "مكتبة aadioptimize للغة APL. كلمات عربية للغة APL تلف حزمة aadioptimize.",
+  "entry": "aadioptimize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aadioptimize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aadioptimize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aadioptimize"
+}
